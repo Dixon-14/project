@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Colorful Travel Agency Website</title>
+  <style>
+    :root{
+      --bg:#e0f7fa;
+      --card:#ffffff;
+      --text:#222;
+      --muted:#555;
+      --accent:#ff6b6b;
+      --accent2:#6c5ce7;
+      --accent3:#4cd137;
+    }
+    body{
+      margin:0;
+      font-family: 'Poppins', Arial, sans-serif;
+      background: url('images/pic7.jpg') center/cover no-repeat fixed;
+      color: var(--text);
+    }
+    header{
+      background: rgba(0,0,50,0.7);
+      padding: 20px;
+      color: white;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+    }
+    nav{display:flex;justify-content:space-between;align-items:center;max-width:1100px;margin:auto}
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin-left:20px;
+      font-weight:600;
+      padding:6px 12px;
+      border-radius:8px;
+      transition: background 0.3s;
+    }
+    nav a:hover{background: rgba(255,255,255,0.2);}
+
+    .hero {
+      height: 90vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 3rem;
+      font-weight: bold;
+      text-align: center;
+      text-shadow: 2px 2px 12px rgba(0,0,0,0.7);
+      background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('images/pic7.jpg') center/cover no-repeat;
+      color: white;
+    }
+
+    .section{
+      max-width:1100px;
+      margin:60px auto;
+      padding:40px 30px;
+      background: rgba(255,255,255,0.95);
+      border-radius: 25px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    .tour-section img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 20px;
+      margin: 20px 0;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+      transition: transform 0.3s;
+    }
+    .tour-section img:hover{transform: scale(1.05);}
+
+    .tour-card{
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      padding: 30px;
+      border-radius: 25px;
+      margin-bottom: 50px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+      color: white;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .tour-card:hover{
+      transform: translateY(-8px);
+      box-shadow: 0 12px 35px rgba(0,0,0,0.3);
+    }
+
+    h1, h2, h3{color: white; text-shadow: 2px 2px 10px rgba(0,0,0,0.6);}
+
+    ul{list-style: none; padding-left:0;}
+    li{margin: 8px 0;}
+
+    @keyframes fadeIn {
+      from {opacity:0; transform: translateY(20px);}
+      to {opacity:1; transform: translateY(0);}
+    }
+
+    footer{
+      text-align:center;
+      padding:30px;
+      color:white;
+      background: rgba(0,0,50,0.7);
+      box-shadow: 0 -4px 12px rgba(0,0,0,0.5);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <h2>FlyTunisia Agency</h2>
+      <div>
+        <a href="#home">Home</a>
+        <a href="#walk-tour">Tours</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+    <div class="hero">
+      <h1>Explore Tunisia on Foot & by Air</h1>
+    </div>
+  </header>
+
+  <section id="walk-tour" class="tour-section">
+
+  <div class="tour-card">
+    <h2>Day 1 — Tunis Medina</h2>
+    <img src="images/pic1.jpg" alt="Tunis Medina">
+    <ul>
+      <li><strong>Bab el Bhar</strong> — Entry to the Medina.</li>
+      <li><strong>Souk el Attarine</strong> — Spices and perfumes.</li>
+      <li><strong>Zitouna Mosque</strong></li>
+      <li><strong>Dar Ben Abdallah Museum</strong></li>
+    </ul>
+    <p><strong>Hotel:</strong> <img src="images/pic2.jpeg" alt="Hotel Royal Victoria"></p>
+  </div>
+
+  <div class="tour-card">
+    <h2>Day 2 — Tunis to Carthage</h2>
+    <img src="images/pic3.jpeg" alt="Carthage">
+    <ul>
+      <li>Cathedral of St. Vincent de Paul</li>
+      <li>Théâtre Municipal</li>
+      <li>Carthage Byrsa Hill</li>
+      <li>Roman Villas</li>
+      <li>Antonine Baths</li>
+    </ul>
+    <p><strong>Hotel:</strong> <img src="images/pic4.jpeg" alt="Hotel The Residence Tunis"></p>
+  </div>
+
+  <div class="tour-card">
+    <h2>Day 3 — Carthage to Sidi Bou Said</h2>
+    <img src="images/pic5.jpeg" alt="Sidi Bou Said">
+    <ul>
+      <li>Amilcar Beach</li>
+      <li>Sidi Bou Said Marina</li>
+      <li>Rue Dr Habib</li>
+      <li>Café des Délices</li>
+      <li>Place Sidi Bou Said</li>
+    </ul>
+    <p><strong>Hotel:</strong> <img src="images/pic6.jpeg" alt="Hotel Dar Said / La Villa Bleue"></p>
+  </div>
+
+</section>
+
+  <footer>© 2025 FlyTunisia Agency. All rights reserved.</footer>
+</body>
+</html>
